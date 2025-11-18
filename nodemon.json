@@ -1,0 +1,5 @@
+{
+  "watch": ["server/"],
+  "ignore": ["server/temp/", "server/public/videos/", "server/data/", "node_modules/"],
+  "ext": "js,json"
+}
